@@ -48,7 +48,8 @@ No codegen, no migrations, no bundler/dist output required for local work
 - **`npm run test:e2e` is broken**: it calls `tests/e2e/smoke.sh`, which does not
   exist in the repo. Don't rely on it; file an issue or add the script.
   During unrelated work, do not fix it: file the issue with
-  `gh issue create --label agent-found`.
+  `gh issue create --label agent-found`. If the label is missing, create it
+  first with `gh label create agent-found`.
 
 ## Toolchain
 
