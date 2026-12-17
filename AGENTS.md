@@ -45,6 +45,9 @@ No codegen, no migrations, no bundler/dist output required for local work
 - `ModelConfig.input` is a readonly tuple; `index.ts` spreads it to a mutable
   array before registration (`input: [...model.input]`).
 - Tests inject I/O (fetch, fs, env) rather than hitting the real network/filesystem.
+- **Unrelated bugs:** do not fix a bug that is not related to the current change.
+  Open an issue with `gh issue create --label agent-found`. If the label is
+  missing, create it first with `gh label create agent-found`.
 
 ## Toolchain
 
