@@ -47,11 +47,11 @@ No codegen, no migrations, no bundler/dist output required for local work
 - Tests inject I/O (fetch, fs, env) rather than hitting the real network/filesystem.
 - **Unrelated bugs:** do not fix a bug that is not related to the current change.
   Open an issue with
-  `gh issue create --label agent-found --title "<title>" --body-file - <<'EOF'`,
-  then the body, then a line with only `EOF`. The quoted `'EOF'` stops the
-  shell from running backticks or `$(...)` in the body. Do not put backticks
-  or `$` in the title. If the label is missing, create it first with
-  `gh label create agent-found`.
+  `gh issue create --label agent-found --title "<title>" --body-file - <<'AGENT_FOUND_EOF'`,
+  then the body, then a line with only `AGENT_FOUND_EOF`. The quoted
+  delimiter stops the shell from running backticks or `$(...)` in the body.
+  Do not put backticks, `$`, `\`, or double quotes in the title. If the
+  label is missing, create it first with `gh label create agent-found`.
 
 ## Toolchain
 
